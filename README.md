@@ -76,17 +76,18 @@ Everything profiled for Care GP is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Care Gp Domain Security](https://apis.io/security/care-gp/care-gp-domain-security/)
+- [Care GP Domain Security](https://apis.io/security/care-gp/care-gp-domain-security/)
+- [Care GP Vulnerability Disclosure](https://apis.io/security/care-gp/care-gp-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Care Gp Plans Pricing](https://apis.io/plans/care-gp/care-gp-plans-pricing/)
+- [Care GP Plans Pricing](https://apis.io/plans/care-gp/care-gp-plans-pricing/)
 
 ## Where to find this API
 
@@ -94,11 +95,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://caregp.com.au/)
 - [Pricing](https://caregp.com.au/pricing)
+- [Security](https://www.caregp.com.au/security)
 - [Compliance](https://caregp.com.au/)
+- [Trust centre](https://trust.caregp.com.au/)
+- [Terms of service](https://www.caregp.com.au/terms-of-use)
+- [Privacy policy](https://www.caregp.com.au/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 15.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.6** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -107,7 +112,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 56.6 |
+| Access clarity | 55.3 |
 
 **Agent readiness 0.0** — human-only
 
@@ -132,8 +137,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 8.1** — Health
+**Regulatory alignment 3.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/care-gp/](https://apis.io/providers/care-gp/).
 
